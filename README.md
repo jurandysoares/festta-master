@@ -1,2 +1,30 @@
 # festta-master
+
 Festta's (Fast student attendance) Master App
+
+## Menu
+
+1. Iniciar aula
+2. Finalizar aula
+
+## Executar
+
+Com o ambiente do projeto instalado, inicie a interface no terminal:
+
+```powershell
+uv run main.py
+```
+
+O aplicativo exibe **Iniciar aula** inicialmente. Após iniciar, exibe
+**Finalizar aula**; ao finalizar, o aplicativo é encerrado. O estado é mantido
+somente enquanto a aplicação está aberta.
+
+## Prompt
+
+Inicialmente, o seguinte prompt foi passado para o Copilot:
+
+> Faça uma aplicação tui com a biblioteca textual do Python. Esta aplicação será usado por um docente. Inicialmente, ela terá 2 botões, que serão exibidos, em sequência: Iniciar aula; Finalizar aula. O comportamento do aplicativo será baseado em máquina de estados finita. Estados:​‌
+>
+> 1. Sem aula;​‌
+> 2. Aula iniciada (Após docente pressionar o botão "Iniciar aula"); e​‌
+> 3. Aula finalizada (Após docente pressionar o botão "Finalizar aula").
