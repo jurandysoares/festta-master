@@ -17,7 +17,14 @@ uv run main.py
 
 O aplicativo exibe **Iniciar aula** inicialmente. Após iniciar, exibe
 **Finalizar aula**; ao finalizar, o aplicativo é encerrado. O estado é mantido
-somente enquanto a aplicação está aberta.
+somente enquanto a aplicação está aberta. Para iniciar, o aplicativo lê
+`~/.config/festta-master/festta-conf.json`; se o arquivo não existir, executa
+`festta-master-conf.ps1` com PowerShell e envia os dados ao serviço de regência.
+
+## Logs
+
+Os eventos de início e encerramento do aplicativo, erros e transições de estado
+são registrados em `~/.config/festta-master/festta-master-log-<usuário>.log`.
 
 ## Prompt
 
