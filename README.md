@@ -7,6 +7,26 @@ Festta's (Fast student attendance) Master App
 1. Iniciar aula
 2. Finalizar aula
 
+## Install
+
+No PowerShell do Windows, baixe o script de instalação, confira seu conteúdo e
+execute-o:
+
+```powershell
+$installScript = Join-Path $env:TEMP "festta-install.ps1"
+Invoke-WebRequest `
+  -Uri "https://raw.githubusercontent.com/jurandysoares/festta-master/main/install.ps1" `
+  -OutFile $installScript
+Get-Content $installScript
+& $installScript
+```
+
+Revise o script antes de executá-lo. Ele instala o `uv` com o `winget` caso
+necessário, clona o repositório em `Documents\festta-master`, cria um atalho na
+área de trabalho e inicia o aplicativo. Não use `Invoke-Expression` (`iex`)
+para executar o conteúdo remoto diretamente, pois isso impede a inspeção prévia
+do script.
+
 ## Executar
 
 Com o ambiente do projeto instalado, inicie a interface no terminal:
